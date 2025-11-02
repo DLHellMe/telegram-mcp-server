@@ -2,6 +2,10 @@
 
 A powerful MCP (Model Context Protocol) server that enables Claude to interact with Telegram channels and groups. This server provides both web scraping and direct API access to Telegram content.
 
+<a href="https://glama.ai/mcp/servers/@DLHellMe/telegram-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@DLHellMe/telegram-mcp-server/badge" alt="Telegram Server MCP server" />
+</a>
+
 ## 🚀 Features
 
 ### Version 0.3.0 - Dual Mode Operation
